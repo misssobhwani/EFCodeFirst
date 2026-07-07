@@ -1,0 +1,16 @@
+@baseUrl = https://localhost:7175
+
+### Create a department
+POST {{baseUrl}}/api/departments
+Content-Type: application/json
+
+{
+  "name": "Engineering",
+  "location": "Bengaluru"
+}
+
+### Get all departments
+GET {{baseUrl}}/api/departments
+
+### Get one
+GET {{baseUrl}}/api/departments/1
